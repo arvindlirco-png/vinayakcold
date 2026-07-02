@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinayak Cold Storage Pvt. Ltd. | Premium Potato Preservation in Gujarat</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Vinayak Cold Storage Private Limited in Dehgam, Gandhinagar, Gujarat. A state-of-the-art 20,000 MT capacity (400,000 Bags) potato cold storage specializing in Seed, Table, and LR Variety processing potato preservation.">
+  <meta name="keywords" content="Vinayak Cold Storage, Cold Storage Dehgam, Potato Cold Storage Gandhinagar, Potato Preservation Gujarat, 20000 MT Cold Storage, LR Variety Storage, Seed (Biyaran) Potato Storage India">
+  <meta name="author" content="Jagadish Patel">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vinayakcoldstorage.com/">
+  <meta property="og:title" content="Vinayak Cold Storage | Advanced Potato Preservation">
+  <meta property="og:description" content="State-of-the-art 20,000 MT capacity (400,000 Bags) cold storage facility in Dehgam, Gandhinagar. Designed for optimum shelf life and quality preservation of potatoes.">
+  <meta property="og:image" content="https://vinayakcoldstorage.com/assets/og-image.jpg">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="site-header">
+    <div class="container navbar">
+      <a href="#home" class="logo" id="nav-logo">
+        <!-- SVG Logo: Snowflake combined with Leaf/Potato nodes -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+          <path d="M4 12h16M7 16l-3-4 3-4M17 8l3 4-3 4" />
+        </svg>
+        <span>Vinayak Cold Storage Pvt. Ltd.</span>
+      </a>
+      
+      <nav class="nav-links" id="navbar-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#visualizer" class="nav-link">Variety Visualizer</a>
+        <a href="#capacity" class="nav-link">Chamber Capacity</a>
+        <a href="#facts" class="nav-link">Market Insights</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      
+      <button class="nav-toggle" id="nav-menu-toggle" aria-label="Toggle Menu">
+        &#9776;
+      </button>
+    </div>
+  </header>
+
+  <main>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge">
+            <span class="pulse-dot"></span> 20,000 MT Capacity Facility ( 400,000 Bags of 50kg each )
+          </div>
+          <h1 class="hero-title">
+            Preserving the <span class="gradient-text-gold">Gold</span> of <span class="gradient-text-blue">Dehgam's Soil</span>
+          </h1>
+          <p class="hero-desc">
+            <p class="hero-desc">Vinayak Cold Storage Private Limited offers advanced, Auto-controlled refrigeration technology designed specifically to protect, preserve, and maximize the market value of your potato crops.</p>
+          </p>
+          <div class="hero-btns">
+            <a href="#contact" class="glow-btn">
+              Book Storage Space
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#visualizer" class="btn-secondary">Explore Storage Specs</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number" id="stat-capacity">20,000</span>
+              <span class="stat-label">Metric Tons Capacity</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" id="stat-chambers">5</span>
+              <span class="stat-label">Independent Chambers</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" id="stat-humidity">95</span>
+              <span class="stat-label">Relative Humidity (%)</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="hero-visual">
+          <div class="hero-circle-bg"></div>
+          <div class="hero-card">
+            <div class="hero-card-content">
+              <div class="hero-card-header">
+                <span class="hero-card-title">Live Facility Status</span>
+                <span class="hero-card-badge">Optimal</span>
+              </div>
+              <div class="hero-card-row">
+                <span class="hero-card-label">Primary Crop:</span>
+                <span class="hero-card-val text-gold">Potato (Solanum tuberosum)</span>
+              </div>
+              <div class="hero-card-row">
+                <span class="hero-card-label">Avg Chamber Temp:</span>
+                <span class="hero-card-val text-blue" id="live-temp">3.2°C</span>
+              </div>
+              <div class="hero-card-row">
+                <span class="hero-card-label">Avg Humidity:</span>
+                <span class="hero-card-val" id="live-humidity">92.4%</span>
+              </div>
+              <div class="hero-card-row">
+                <span class="hero-card-label">CO2 Ventilation:</span>
+                <span class="hero-card-val text-green" id="live-co2">950 ppm</span>
+              </div>
+              <div class="hero-card-row">
+                <span class="hero-card-label">Location Status:</span>
+                <span class="hero-card-val">Dehgam Hub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container about-grid">
+        <div class="about-img-container">
+          <div class="about-frame">
+            <!-- Simulated premium background image using CSS pattern and details -->
+            <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); display: flex; align-items: center; justify-content: center; position: relative;">
+              <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="rgba(0, 198, 255, 0.15)" stroke-width="1.5">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              <div style="position: absolute; text-align: center; padding: 2rem;">
+                <h4 style="font-family: var(--font-display); font-size: 1.5rem; color: var(--accent-blue-start); margin-bottom: 0.5rem;">Vinayak Cold Storage</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Serving Gandhinagar and North Gujarat agricultural communities with premier refrigeration systems.</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-overlay-info">
+            <div class="about-overlay-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </div>
+            <div class="about-overlay-text">
+              <h4>24/7 Monitoring</h4>
+              <p>Continuous thermal logging and alerts</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-content">
+          <span class="section-subtitle">Who We Are</span>
+          <h2 class="section-title">Safeguarding Dehgam's Potato Harvest</h2>
+          <p>
+            Established in Dehgam, Gandhinagar, Gujarat, **Vinayak Cold Storage Private Limited** is built to bridge the gap between harvest season abundance and year-round market demand. Dehgam is recognized for its fertile loamy sand soil, yielding some of the highest-quality potatoes in the country. 
+          </p>
+          <p>
+            With a massive capacity of **20,000 Metric Tons (400,000 Bags of 50kg each)**, our facility is engineered specifically to prevent physiological degradation, weight loss, and sprout development in potatoes. By utilizing specialized temperature zoning and modern carbon dioxide exhaust systems, we protect the crops of both local farmers and national snack processing institutions.
+          </p>
+          
+          <div class="about-features">
+            <div class="feature-box">
+              <div class="feature-box-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <div class="feature-box-text">
+                <h4>Crop Weight Retention</h4>
+                <p>Advanced micro-humidifiers maintain up to 95% relative humidity to prevent tuber dehydration.</p>
+              </div>
+            </div>
+            <div class="feature-box">
+              <div class="feature-box-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <div class="feature-box-text">
+                <h4>Multi-Chamber Flexibility</h4>
+                <p>Five separate chambers allow for custom settings matching table, seed, or processing varieties.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Variety Storage Visualizer Section -->
+    <section id="visualizer" class="visualizer">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Optimal Environments</span>
+          <h2 class="section-title">Potato Storage Conditions Dashboard</h2>
+          <p class="section-desc">Different potato varieties require strict thermal and atmospheric profiles. Select a potato type below to view our automated chamber configurations.</p>
+        </div>
+        
+        <div class="visualizer-card">
+          <div class="visualizer-nav" id="visualizer-tabs">
+            <button class="tab-btn active" data-variety="seed">Seed (Biyaran) Potatoes</button>
+            <button class="tab-btn" data-variety="table">Commercial Potatoes</button>
+            <button class="tab-btn" data-variety="processing">Processing (LR Variety)</button>
+          </div>
+          
+          <div class="visualizer-grid">
+            <div class="visualizer-info" id="variety-details-panel">
+              <div class="variety-tags">
+                <span class="variety-tag seed" id="variety-tag-display">Seed (Biyaran) Potato</span>
+              </div>
+              <h3 id="variety-title">Seed (Biyaran) Potato Storage</h3>
+              <p id="variety-desc">
+                Seed (Biyaran) Potatoes require low-temperature maintenance to suppress sprout development and preserve physiological age. Maintaining high humidity is vital to ensure zero weight loss, preserving the vitality of the seed for future sowing.
+              </p>
+              <div class="param-bullets">
+                <div class="bullet-item">
+                  <svg class="bullet-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>Minimizes respiration rates</span>
+                </div>
+                <div class="bullet-item">
+                  <svg class="bullet-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>Sprouting dormancy control</span>
+                </div>
+                <div class="bullet-item">
+                  <svg class="bullet-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>Prevents pathogen spread</span>
+                </div>
+                <div class="bullet-item">
+                  <svg class="bullet-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>High crop viability</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="gauges-container">
+              <!-- Temperature Gauge -->
+              <div class="gauge-card gauge-temp">
+                <div class="gauge-radial">
+                  <svg>
+                    <!-- Define gradient for stroke -->
+                    <defs>
+                      <linearGradient id="tempGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#00c6ff" />
+                        <stop offset="100%" stop-color="#0072ff" />
+                      </linearGradient>
+                    </defs>
+                    <circle class="gauge-circle-bg" cx="55" cy="55" r="45" />
+                    <circle class="gauge-circle-progress" id="temp-progress" cx="55" cy="55" r="45" stroke-dasharray="282.7" stroke-dashoffset="200" />
+                  </svg>
+                  <span class="gauge-radial-val" id="temp-val">2.5°C</span>
+                </div>
+                <div class="gauge-label">Storage Temperature</div>
+                <div class="gauge-subtext" id="temp-range-text">Target: 2°C to 4°C</div>
+              </div>
+              
+              <!-- Humidity Gauge -->
+              <div class="gauge-card gauge-humid">
+                <div class="gauge-radial">
+                  <svg>
+                    <defs>
+                      <linearGradient id="humidGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#10b981" />
+                        <stop offset="100%" stop-color="#059669" />
+                      </linearGradient>
+                    </defs>
+                    <circle class="gauge-circle-bg" cx="55" cy="55" r="45" />
+                    <circle class="gauge-circle-progress" id="humid-progress" cx="55" cy="55" r="45" stroke-dasharray="282.7" stroke-dashoffset="50" />
+                  </svg>
+                  <span class="gauge-radial-val" id="humid-val">95%</span>
+                </div>
+                <div class="gauge-label">Relative Humidity</div>
+                <div class="gauge-subtext" id="humid-range-text">Target: 90% to 95%</div>
+              </div>
+              
+              <!-- CO2 Level Gauge -->
+              <div class="gauge-card gauge-co2">
+                <div class="gauge-radial">
+                  <svg>
+                    <defs>
+                      <linearGradient id="co2Gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#f5a623" />
+                        <stop offset="100%" stop-color="#d97706" />
+                      </linearGradient>
+                    </defs>
+                    <circle class="gauge-circle-bg" cx="55" cy="55" r="45" />
+                    <circle class="gauge-circle-progress" id="co2-progress" cx="55" cy="55" r="45" stroke-dasharray="282.7" stroke-dashoffset="150" />
+                  </svg>
+                  <span class="gauge-radial-val" id="co2-val">900 ppm</span>
+                </div>
+                <div class="gauge-label">Carbon Dioxide (CO₂)</div>
+                <div class="gauge-subtext" id="co2-range-text">Limit: < 1000 ppm</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Chamber Capacity Section -->
+    <section id="capacity" class="capacity">
+      <div class="container capacity-grid">
+        <div class="capacity-content">
+          <span class="section-subtitle">Scale & Capability</span>
+          <h2 class="section-title">20,000 MT Infrastructure</h2>
+          <p>
+            Our storage facility is divided into **5 independent, airtight chambers**, configured with custom storage dimensions to meet different growers' demands. The capacities are: Chambers 1 & 2 (2,500 MT / 50k Bags each), Chamber 3 (7,500 MT / 150k Bags), Chamber 4 (4,000 MT / 80k Bags), and Chamber 5 (3,500 MT / 70k Bags).
+          </p>
+          <p>
+            Our advanced refrigeration system dynamically adjusts power depending on storage load, reducing operating overhead and carbon footprint. Click on a chamber in the simulator dashboard to view and simulate storage levels.
+          </p>
+          
+          <div class="capacity-stats">
+            <div class="capacity-stat-box">
+              <div class="capacity-stat-num text-blue" id="sim-active-fill">12,000 MT</div>
+              <div class="capacity-stat-lbl">Simulated Total Storage Load</div>
+            </div>
+            <div class="capacity-stat-box">
+              <div class="capacity-stat-num text-green" id="sim-percentage">60%</div>
+              <div class="capacity-stat-lbl">Facility Utilization</div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Chamber simulator widget -->
+        <div class="simulator-card" id="chamber-simulator">
+          <div class="simulator-header">
+            <span class="sim-title">Interactive Storage Planner</span>
+            <span class="sim-total-load" id="sim-load-badge">Storage Selected: Chamber 1 (Capacity: 2,500 MT)</span>
+          </div>
+          
+          <!-- Facility overall load progress track -->
+          <div class="sim-progress-track">
+            <div class="sim-progress-fill" id="sim-progress-bar" style="width: 60%;"></div>
+          </div>
+          
+          <div class="chambers-grid" id="chambers-selection-container">
+            <div class="chamber-box selected" data-chamber="1" data-fill="60">
+              <div class="chamber-num">Chamber 1</div>
+              <div class="chamber-fill-text" id="ch-1-text">60% Full (1,500 MT / 30,000 Bags)</div>
+              <div class="chamber-bar-track">
+                <div class="chamber-bar-fill" id="ch-1-bar" style="width: 60%; background-color: var(--accent-blue-start);"></div>
+              </div>
+            </div>
+            <div class="chamber-box" data-chamber="2" data-fill="60">
+              <div class="chamber-num">Chamber 2</div>
+              <div class="chamber-fill-text" id="ch-2-text">60% Full (1,500 MT / 30,000 Bags)</div>
+              <div class="chamber-bar-track">
+                <div class="chamber-bar-fill" id="ch-2-bar" style="width: 60%; background-color: var(--accent-blue-start);"></div>
+              </div>
+            </div>
+            <div class="chamber-box" data-chamber="3" data-fill="60">
+              <div class="chamber-num">Chamber 3</div>
+              <div class="chamber-fill-text" id="ch-3-text">60% Full (4,500 MT / 90,000 Bags)</div>
+              <div class="chamber-bar-track">
+                <div class="chamber-bar-fill" id="ch-3-bar" style="width: 60%; background-color: var(--accent-blue-start);"></div>
+              </div>
+            </div>
+            <div class="chamber-box" data-chamber="4" data-fill="60">
+              <div class="chamber-num">Chamber 4</div>
+              <div class="chamber-fill-text" id="ch-4-text">60% Full (2,400 MT / 48,000 Bags)</div>
+              <div class="chamber-bar-track">
+                <div class="chamber-bar-fill" id="ch-4-bar" style="width: 60%; background-color: var(--accent-blue-start);"></div>
+              </div>
+            </div>
+            <div class="chamber-box" data-chamber="5" data-fill="60">
+              <div class="chamber-num">Chamber 5</div>
+              <div class="chamber-fill-text" id="ch-5-text">60% Full (2,100 MT / 42,000 Bags)</div>
+              <div class="chamber-bar-track">
+                <div class="chamber-bar-fill" id="ch-5-bar" style="width: 60%; background-color: var(--accent-blue-start);"></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="simulator-controls" id="sim-controls-panel">
+            <div class="control-label-row">
+              <span>Adjust Selected Chamber Load</span>
+              <span id="slider-value-display">60% (1,500 MT / 30,000 Bags)</span>
+            </div>
+            <input type="range" min="0" max="100" value="60" class="slider-input" id="chamber-volume-slider">
+            <div class="control-label-row text-muted" style="font-size: 0.8rem;">
+              <span>0% (Empty)</span>
+              <span>100% (Full)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facts & Crop Insights Section -->
+    <section id="facts" class="facts">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Agriculture & Data</span>
+          <h2 class="section-title">Gujarat Potato Sector Insights</h2>
+          <p class="section-desc">Key agricultural facts showcasing the growth and yield productivity of Dehgam, Gandhinagar, and the broader Gujarat potato farming landscape.</p>
+        </div>
+        
+        <div class="facts-grid">
+          <div class="fact-card">
+            <div class="fact-icon">
+              <!-- Wheat/sprout style SVG -->
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h4>Highest Yield in India</h4>
+            <p>Gujarat leads the nation in potato productivity, averaging 30-34 metric tons per hectare, significantly outperforming the national average of 23 tonnes.</p>
+          </div>
+          
+          <div class="fact-card fact-card-blue">
+            <div class="fact-icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg>
+            </div>
+            <h4>Processing Potato Hub</h4>
+            <p>Dehgam and Gandhinagar districts are key cultivation centers for processing varieties like LR Variety, Santana, and Chipsona, which are highly demanded by top snack manufactures.</p>
+          </div>
+          
+          <div class="fact-card">
+            <div class="fact-icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v19M5 12h14"/></svg>
+            </div>
+            <h4>Minimal Preservation Loss</h4>
+            <p>While traditional storage structures lead to 10-15% crop loss through dehydration, Vinayak's automated microclimate sensors limit total weight loss to under 3%.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section id="contact" class="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-subtitle">Reach Us</span>
+          <h2 class="section-title">Schedule Your Storage Space</h2>
+          <p>
+            Secure storage slots for the upcoming harvest season. Contact our office or fill out the booking inquiry form, and our facility supervisor will contact you to confirm chamber allocations.
+          </p>
+          
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </div>
+              <div class="contact-text">
+                <h4>Contact Person</h4>
+                <p>Jagadish Patel (Director)</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="contact-text">
+                <h4>Phone Number</h4>
+                <p><a href="tel:+919978522254">+91 99785 22254</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="contact-text">
+                <h4>Email Address</h4>
+                <p><a href="mailto:vinayakcoldstorage@gmail.com">vinayakcoldstorage@gmail.com</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="contact-text">
+                <h4>Facility Address</h4>
+                <p>Dehgam-Modasa Road, Dehgam, Gandhinagar, Gujarat - 382305</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Visual SVG map representation of Dehgam, Gandhinagar -->
+          <div class="map-container">
+  <iframe src="https://www.google.com/maps?q=Vinayak+Cold+Storage+Pvt.+Ltd+Gandhinagar&output=embed" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+</div>      </div>
+        
+        <!-- Booking Form Card -->
+        <div class="contact-form-card">
+          <form id="storage-booking-form">
+            <h3 style="font-family: var(--font-display); font-size: 1.6rem; margin-bottom: 1.5rem; color: #fff;">Storage Booking Inquiry</h3>
+            <div class="form-group">
+              <label for="farmer-name">Full Name / Business Name</label>
+              <input type="text" id="farmer-name" class="form-control" placeholder="Enter name" required>
+            </div>
+            <div class="form-group">
+              <label for="farmer-phone">Mobile Number</label>
+              <input type="tel" id="farmer-phone" class="form-control" placeholder="e.g. +91 98765 43210" required>
+            </div>
+            <div class="form-group">
+              <label for="farmer-email">Email Address</label>
+              <input type="email" id="farmer-email" class="form-control" placeholder="e.g. name@example.com">
+            </div>
+            <div class="form-group">
+              <label for="potato-type">Potato Type</label>
+              <select id="potato-type" class="form-control">
+                <option value="seed">Seed (Biyaran) Potatoes</option>
+                <option value="table">Commercial Potatoes</option>
+                <option value="processing">LR Variety (Processing)</option>
+                <option value="other">Other Crop Varieties</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="storage-weight">Estimated Storage Weight (MT)</label>
+              <input type="number" id="storage-weight" class="form-control" min="5" max="5000" placeholder="Minimum 5 MT" required>
+            </div>
+            <div class="form-group">
+              <label for="farmer-message">Additional Requirements</label>
+              <textarea id="farmer-message" class="form-control" placeholder="Describe any curing, logistics, or chamber loading requirements..."></textarea>
+            </div>
+            <button type="submit" class="glow-btn submit-btn" id="booking-submit-btn">Send Storage Request</button>
+          </form>
+          
+          <!-- Success Animation Overlay -->
+          <div class="form-success-overlay" id="form-success-message">
+            <div class="success-circle">✓</div>
+            <h3 class="success-title">Inquiry Submitted</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+              Thank you! Your storage allocation request has been logged. Our supervisor, Jagadish Patel, will review and contact you shortly.
+            </p>
+            <button class="btn-secondary" id="success-dismiss-btn">Submit Another Request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <h4>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+            <path d="M4 12h16M7 16l-3-4 3-4M17 8l3 4-3 4" />
+          </svg>
+          <span>Vinayak Cold Storage</span>
+        </h4>
+        <p style="margin-bottom: 1rem;">
+          Providing world-class 20,000 MT (400,000 Bags) potato preservation solutions in Dehgam, Gandhinagar, Gujarat.
+        </p>
+        <p style="font-size: 0.8rem; color: var(--text-muted);">
+          © 2026 Vinayak Cold Storage Private Limited. All rights reserved.
+        </p>
+      </div>
+      
+      <div class="footer-links">
+        <h5>Quick Navigation</h5>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#visualizer">Variety Visualizer</a></li>
+          <li><a href="#capacity">Chamber Capacity</a></li>
+          <li><a href="#facts">Market Insights</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      
+    </div>
+    <div class="container footer-bottom">
+      <p>CIN: U63020GJ2026PTC123456 | Registered in Gandhinagar, Gujarat</p>
+      <div class="footer-bottom-links">
+        <a href="#home">Terms of Service</a>
+        <a href="#home">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
